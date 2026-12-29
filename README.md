@@ -15,7 +15,7 @@ Scanning, accessing, or attacking systems you do not own or have written permiss
 
 ## Week 1: Hashing Files in Python
 
-`hash_files.py` creates a test folder with 5 sample files, computes a hash for each file, and handles missing-file errors without crashing.
+`filewatch.py` creates a test folder with 5 sample files, computes a hash for each file, and handles missing-file errors without crashing.
 
 Files are read in 4096-byte chunks, so large files do not need to fit in memory.
 
@@ -49,4 +49,4 @@ SHA-1 is deprecated because practical collision attacks have been demonstrated a
 ## Run
 
 ```bash
-python hash_files.py
+python filewatch.py
