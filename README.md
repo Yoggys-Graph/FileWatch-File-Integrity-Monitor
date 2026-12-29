@@ -3,9 +3,11 @@
 A Python file integrity monitor built during my SkillMe Cybersecurity Internship. It detects unauthorised changes to important files by comparing cryptographic hashes against a trusted baseline.
 
 ## Legal and Ethical Note
+
 Scanning, accessing, or attacking systems you do not own or have written permission to test is illegal. This project only monitors files in my own test folder.
 
 ## Roadmap
+
 - [x] Week 1: Hashing files in Python
 - [ ] Week 2: Baseline and change detection
 - [ ] Week 3: Continuous monitoring
@@ -18,6 +20,7 @@ Scanning, accessing, or attacking systems you do not own or have written permiss
 Files are read in 4096-byte chunks, so large files do not need to fit in memory.
 
 ### Test Results
+
 | Test | Result |
 | --- | --- |
 | First run | SHA-256 hashes generated for all 5 files |
@@ -40,8 +43,10 @@ Changing one digit produced a completely different hash. This is the avalanche e
 ![Unchanged run](screenshots/03-week1-unchanged-run.png)
 
 ### Why SHA-256 over SHA-1?
+
 SHA-1 is deprecated because practical collision attacks have been demonstrated against it, meaning two different files can be made to produce the same SHA-1 hash. SHA-256 produces a 256-bit hash and remains the recommended choice for file integrity checking.
 
 ## Run
+
 ```bash
 python hash_files.py
