@@ -60,6 +60,19 @@ python filewatch.py check      # compare folder against baseline
 python -m pytest test_filewatch.py -v
 ```
 
+### Evidence
+
+**Tamper Detection: Added, Modified and Deleted**
+![Tamper detection showing added, modified and deleted files](screenshots/week2-tamper-detection.png)
+
+**Clean Check: No Changes Detected**
+![Check on unchanged folder reporting no changes](screenshots/week2-clean-check.png)
+
+**Automated Tests: 6 Passed**
+![Pytest results showing 6 tests passed](screenshots/week2-pytest-results.png)
+
+---
+
 ## Internship
 
 This project was built during the remote [cybersecurity internship](https://www.skill-me-intern.in/internships/cybersecurity?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
