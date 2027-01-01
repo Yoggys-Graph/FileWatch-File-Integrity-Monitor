@@ -46,13 +46,9 @@ Changing one digit produced a completely different hash. This is the avalanche e
 
 SHA-1 is deprecated because practical collision attacks have been demonstrated against it, meaning two different files can be made to produce the same SHA-1 hash. SHA-256 produces a 256-bit hash and remains the recommended choice for file integrity checking.
 
-## Run
-
-```bash
-python filewatch.py
-```
-
 ## Week 2: Baseline and Change Detection
+
+## Run
 
 ```bash
 python filewatch.py baseline   # save hashes to baseline.json
@@ -63,10 +59,10 @@ python -m pytest test_filewatch.py -v
 ### Evidence
 
 **Tamper Detection: Added, Modified and Deleted**
-![Tamper detection showing added, modified and deleted files](screenshots/week2-tamper-detection.png)
+![Tamper detection showing added, modified and deleted files](screenshots/week2-clean-check.jpg)
 
 **Clean Check: No Changes Detected**
-![Check on unchanged folder reporting no changes](screenshots/week2-clean-check.png)
+![Check on unchanged folder reporting no changes](screenshots/week2-tamper-detection.jpg)
 
 **Automated Tests: 6 Passed**
 ![Pytest results showing 6 tests passed](screenshots/week2-pytest-results.png)
