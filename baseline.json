@@ -1,1 +1,7 @@
-
+{
+  "config.txt": "eb46793906b27131a4c864877d102d93780c06564dd9b436f7cbfc1463ffbdbb",
+  "network_notes.txt": "7fd859331ebcb24be0d752c515d40f37faf6ec1b606d4bc659af671e375a3751",
+  "policy.txt": "317d92d36619fb79734eb4e9458bc6192660a1f894bc84a8dd81cee64a17c1be",
+  "server_log.txt": "f2cfeef3c17e96c38ab0ea9f7def9c203b990cb59b94a3b5845b8112fe563b13",
+  "users.txt": "f5f4179be386cd32fd25720124f832f1b0e8ec84d422e6956ed3d91de9b51af4"
+}
