@@ -59,10 +59,10 @@ python -m pytest test_filewatch.py -v
 ### Evidence
 
 **Tamper Detection: Added, Modified and Deleted**
-![Tamper detection showing added, modified and deleted files](screenshots/week2-clean-check.jpg)
+![Tamper detection showing added, modified and deleted files](screenshots/week2-clean-check.png)
 
 **Clean Check: No Changes Detected**
-![Check on unchanged folder reporting no changes](screenshots/week2-tamper-detection.jpg)
+![Check on unchanged folder reporting no changes](screenshots/week2-tamper-detection.png)
 
 **Automated Tests: 6 Passed**
 ![Pytest results showing 6 tests passed](screenshots/week2-pytest-results.png)
