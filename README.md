@@ -9,7 +9,7 @@ Scanning, accessing, or attacking systems you do not own or have written permiss
 ## Roadmap
 
 - [x] Week 1: Hashing files in Python
-- [ ] Week 2: Baseline and change detection
+- [x] Week 2: Baseline and change detection
 - [ ] Week 3: Continuous monitoring
 - [ ] Week 4: Integrity report and dashboard
 
