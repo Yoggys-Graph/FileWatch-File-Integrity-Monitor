@@ -59,3 +59,14 @@ This project was built during the remote [cybersecurity internship](https://www.
 [![SkillMe cybersecurity internship](https://img.shields.io/static/v1?label=SkillMe&message=cybersecurity%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=5117)
 
 Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=5117
+
+
+## Week 2: Baseline and Change Detection
+
+```bash
+python filewatch.py baseline   # save hashes to baseline.json
+python filewatch.py check      # compare folder against baseline
+python -m pytest test_filewatch.py -v
+```
+
+
